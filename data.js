@@ -47,7 +47,7 @@ const OSINT_DATA = [
       },
       {
         name: "Sightengine AI Detector",
-        url: "https://sightengine.com/",
+        url: "https://sightengine.com/detect-ai-generated-images",
         desc: "מערכת בדיקה מקוונת לזיהוי תמונות פנים שנוצרו על ידי בינה מלאכותית, המיועדת לוודא שתמונת האווטאר עוברת את מנגנוני הסינון של הרשתות החברתיות.",
         tags: ["אימות תמונה", "זיהוי AI", "בדיקת בטיחות"],
         badge: "recommended"
