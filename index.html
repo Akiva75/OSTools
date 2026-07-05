@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="פורטל קישורים מקיף של כלי מודיעין ממקורות גלויים (OSINT) המבוסס על תכני קורס רכז איסוף רשתי.">
+  <title>פורטל כלי אוסינט - קורס רכז איסוף רשתי</title>
+  
+  <!-- Google Fonts - Rubik -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Decorative Elements -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-grid"></div>
+
+  <div class="app-container">
+    <!-- Header -->
+    <header class="main-header">
+      <div class="logo-area">
+        <i class="fa-solid fa-user-secret logo-icon"></i>
+        <h1>ארגז כלי OSINT</h1>
+        <p class="subtitle">אינדקס כלים וקישורים מקיף - קורס רכז איסוף רשתי</p>
+      </div>
+      <div class="header-badge">מודיעין מקורות גלויים</div>
+    </header>
+
+    <!-- Search and Filter Panel -->
+    <section class="control-panel">
+      <!-- Search Box -->
+      <div class="search-box-container">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" id="search-input" placeholder="חפש כלי, תיאור או תגית..." autocomplete="off">
+        <button id="clear-search" class="clear-btn" style="display: none;">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="filter-wrapper">
+        <span class="filter-label"><i class="fa-solid fa-sliders"></i> סנן לפי נושא:</span>
+        <div class="filter-pills" id="category-pills">
+          <button class="pill active" data-category="all">הכל</button>
+          <!-- Categories will be injected here -->
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Stats Summary -->
+    <div class="stats-summary" id="stats-summary">
+      נמצאו <span id="tools-count">0</span> כלים
+    </div>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- No Results State -->
+      <div class="no-results" id="no-results" style="display: none;">
+        <i class="fa-solid fa-ban"></i>
+        <h3>לא נמצאו כלים מתאימים</h3>
+        <p>נסה לשנות את מונחי החיפוש או להסיר מסננים.</p>
+        <button id="reset-all-btn" class="reset-btn">איפוס חיפוש</button>
+      </div>
+
+      <!-- Tools Directory -->
+      <div class="directory-grid" id="directory-grid">
+        <!-- Categories and Tools will be injected dynamically -->
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="footer-content">
+        <p>© 2026 פורטל כלי אוסינט. כל הזכויות שמורות.</p>
+        <p class="footer-note">נבנה עבור קורס רכז איסוף רשתי. השימוש בכלים באחריות המשתמש בלבד.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Data and Application Script -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
